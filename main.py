@@ -64,7 +64,7 @@ def init_db():
         """)
 
 BASE = """
-<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!doctype html><html lang="en"><head><meta name="google-site-verification" content="cjzismSNN0wPJ9734_aJDuhlDM-kuRdinIkVCpizteQ" /><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title }} | Nawadurga Electronics</title>
 <style>
