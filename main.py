@@ -146,6 +146,8 @@ BASE = r"""
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="google-site-verification" content="cjzismSNN0wPJ9734_aJDuhlDM-kuRdinIkVCpizteQ" />
+
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Shop televisions, refrigerators, washing machines, air conditioners and home appliances at Nawadurga Electronics, Urlabari.">
 <meta name="theme-color" content="#30291e"><meta property="og:title" content="{{ title }} | Nawadurga Electronics"><meta property="og:description" content="Premium home appliances in Urlabari, Morang.">
